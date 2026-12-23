@@ -1,0 +1,13 @@
+name: Mac
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sw_vers
+          uname -m
+          xcodebuild -version
